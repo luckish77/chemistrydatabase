@@ -382,7 +382,7 @@ if selected_page == "About":
                 font-weight:800;
                 color:#7257E8;
                 margin:12px 0 5px;">
-                CHEMISTRY STUDENT
+                LUCKISH
             </div>
             <div class="muted">
                 College assignment · Chemistry Virtual Lab
@@ -413,7 +413,7 @@ if selected_page == "About":
     )
 
     st.markdown("---")
-    st.caption("Chemistry Database · Developed by CHEMISTRY STUDENT")
+    st.caption("Chemistry Database · Developed by LUCKISH")
     st.stop()
 
 
